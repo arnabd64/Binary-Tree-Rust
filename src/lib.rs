@@ -26,7 +26,7 @@ impl Node {
             std::cmp::Ordering::Less | std::cmp::Ordering::Equal => match &mut self.right {
                 None => self.right = Some(Box::new(node)),
                 Some(right) => right.connect(node),
-            }
+            },
         }
     }
 
